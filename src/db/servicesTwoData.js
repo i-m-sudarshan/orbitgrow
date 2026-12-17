@@ -1,0 +1,42 @@
+export const servicesTwoData = [
+  {
+    id: 1,
+    title: 'SEO & Ads Marketing',
+    slug: 'seo-ads-marketing',
+    description: 'Rank higher, capture intent, and scale paid campaigns with data-led SEO and advertising that delivers measurable ROI.',
+    imgSrc: '/images/services/abstract-shape_1.svg',
+    delay: 100,
+  },
+  {
+    id: 2,
+    title: 'Digital Marketing',
+    slug: 'digital-marketing',
+    description: 'Channel strategy, campaigns, and analytics that connect your brand to measurable growth across every customer touchpoint.',
+    imgSrc: '/images/services/x_2.svg',
+    delay: 200,
+  },
+  {
+    id: 3,
+    title: 'Graphic Designing',
+    slug: 'graphic-designing',
+    description: 'Brand identity, campaign creative, and marketing collateral that look premium and stay consistent wherever your audience finds you.',
+    imgSrc: '/images/services/cubes_1.svg',
+    delay: 300,
+  },
+  {
+    id: 4,
+    title: 'Video Editing',
+    slug: 'video-editing',
+    description: 'Professional post-production with storytelling at the core. We cut, grade, and package video that holds attention and drives action.',
+    imgSrc: '/images/services/abstract-shape3.svg',
+    delay: 400,
+  },
+  {
+    id: 5,
+    title: 'Software & Web Development',
+    slug: 'software-and-web-development',
+    description: 'Custom websites and web apps built with modern stacks, clean architecture, and a user experience designed to convert visitors into customers.',
+    imgSrc: '/images/services/abstract-shape1.svg',
+    delay: 500,
+  },
+];
